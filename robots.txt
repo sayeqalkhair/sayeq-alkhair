@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sayeqalkhair.github.io/sayeq-alkhair/sitemap.xml
